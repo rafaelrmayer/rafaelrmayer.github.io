@@ -14,8 +14,6 @@ Este repositório reúne meu portfólio pessoal: projetos de software, experimen
 
 Sou **Rafael Ricardo Mayer**, desenvolvedor de software, pesquisador independente e autor. Meu trabalho explora maneiras de aproximar tecnologia, acessibilidade, educação e necessidades reais das pessoas.
 
-> Não quero apenas deixar um legado de tecnologia para minhas filhas. Quero ajudar a construir o mundo em que elas vão viver, e contribuir para que esse mundo também seja melhor para outras pessoas.
-
 ## Projetos independentes, um propósito comum
 
 ![Mapa dos projetos em torno da neurodiversidade: Jornada de Bia — comunicar; Pequenas Girafas — aprender; Sensory Load — acessibilidade; Rede Girassol — cuidar; Non Verbal — compreender.](mapa-projetos.png)
@@ -28,6 +26,7 @@ Comunicação, aprendizagem, acessibilidade e acesso à informação. Ilustraç�
 |---|---|---|
 | 🌸 **Jornada de Bia** | Aplicativo de comunicação assistiva com cartões visuais, síntese de voz, personalização e pesquisa experimental em aprendizado de máquina. | [Código — Sakura V9.1](https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1) · [Aplicativo](https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/) |
 | 🦒 **Pequenas Girafas** | Demonstração experimental de alfabetização inclusiva com imagens, áudio pt-BR, letras móveis e sugestões por regras locais. Reutilização não comercial; sem validação pedagógica. | [Demonstração](https://pequenas-girafas.onrender.com/) · [Código e licença](https://github.com/rafaelrmayer/pequenas-girafas) |
+| 🧠 **Neural API** | Ordenação experimental de cartões com dados sintéticos e demonstração executada no navegador. | [Demonstração](https://rafaelrmayer.github.io/#neural-api) · [Código](https://github.com/rafaelrmayer/neural-api) · [RapidAPI](https://rapidapi.com/RafaelMayer/api/neural-api) |
 | **Nonverbal API** | Corpo e rosto por foto, medidas acústicas em WAV e demonstração com câmera, mãos e vídeo local. Sem inferir emoção, intenção ou identidade. | [Demonstração](https://nonverbal-api.onrender.com/) · [Documentação](https://nonverbal-api.onrender.com/docs) · [Código](https://github.com/rafaelrmayer/nonverbal-api) · [RapidAPI](https://rapidapi.com/RafaelMayer/api/nonverbal-api) |
 | 🌿 **Sensory Load API** | Consulta, comparação e simulação de cinco fatores sensoriais, com dados fictícios e cálculo experimental sem recomendação individual. | [Demonstração](https://sensory-load-api.onrender.com/) · [Documentação](https://sensory-load-api.onrender.com/docs) · [RapidAPI](https://rapidapi.com/RafaelMayer/api/sensory-load-api) · [Código](https://github.com/rafaelrmayer/sensory-load-api) |
 | 🌻 **Rede Girassol API** | Projeto social de consulta a dados públicos de saúde, reabilitação e atendimento a autistas documentado, com contatos, fontes e orientações de acesso. | [Painel](https://rede-girassol-api-v-1.rafael10mayer.workers.dev/) · [Documentação](https://rede-girassol-api-v-1.rafael10mayer.workers.dev/docs) · [Código](https://github.com/rafaelrmayer/Rede_Girassol_API_V_1) |
@@ -60,19 +59,6 @@ A implementação usa TypeScript, Python, Cloudflare Workers/D1, GitHub Actions 
 - Tecnologia assistiva e acessibilidade digital
 - Neurodiversidade e educação inclusiva
 - Desenvolvimento web, APIs e arquitetura de software
-
-## Contato
-
-- [Portfólio](https://rafaelrmayer.github.io/)
-- [GitHub](https://github.com/rafaelrmayer)
-- [LinkedIn](https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/)
-- [Instagram](https://www.instagram.com/rafael_rmayer/)
-
----
-
-**Desenvolvido por Rafael Ricardo Mayer**
-
-*Sempre rumo à utopia e ao horizonte. ♾️*
 
 ## Demonstração interativa da Neural API
 
