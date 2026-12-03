@@ -18,15 +18,33 @@
 .skip-link{position:fixed;top:12px;left:12px;z-index:10;padding:10px 14px;background:var(--accent);color:var(--bg);border-radius:8px;transform:translateY(calc(-100% - 24px))}
 .skip-link:focus{transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.case-flow{padding:0;list-style:none;align-items:stretch}
+.case-flow p{margin-top:0}
+.case-example{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:var(--accent2)}
 </style>
 <link rel="stylesheet" href="css/neural-demo.css">
 </head>
 <body>
 <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
-<header><a class="brand" href="#inicio">Rafael Ricardo Mayer <span aria-hidden="true">♾️</span></a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#neural-api">Neural API</a><a href="#publicacoes">Publicações</a><a href="#contato">Contato</a></nav></header>
+<header><a class="brand" href="#inicio">Rafael Ricardo Mayer <span aria-hidden="true">♾️</span></a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#estudo-jornada">Estudo de caso</a><a href="#projetos">Projetos</a><a href="#neural-api">Neural API</a><a href="#publicacoes">Publicações</a><a href="#contato">Contato</a></nav></header>
 <main id="inicio" tabindex="-1">
 <div class="hero"><div class="hero-copy"><p class="eyebrow">Desenvolvimento · Pesquisa · Acessibilidade</p><h1>Tecnologia com <span>propósito humano.</span></h1><p class="lead">Sou Rafael Ricardo Mayer, desenvolvedor de software, pesquisador independente e autor. Exploro como a inteligência artificial e a tecnologia assistiva podem ampliar possibilidades de comunicação, autonomia e inclusão.</p><div class="actions"><a class="button" href="#projetos">Conhecer projetos</a><a class="button secondary" href="#neural-api">Testar a Neural API</a><a class="button secondary" href="https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/" target="_blank" rel="noopener noreferrer">Meu LinkedIn ↗</a></div></div><img class="profile-photo" src="assets/rafael-mayer.jpg" width="460" height="460" alt="Retrato de Rafael Ricardo Mayer" decoding="async"></div>
 <section id="sobre"><p class="eyebrow">Sobre mim</p><h2>Pesquisa aplicada, código e pessoas.</h2><p class="intro">Meu trabalho conecta desenvolvimento de software, inteligência artificial, acessibilidade e tecnologias para pessoas neurodivergentes, especialmente pessoas autistas. Desenvolvo projetos independentes e experimentais, com atenção à privacidade, ao aprendizado contínuo e às necessidades reais das pessoas.</p></section>
+<section id="estudo-jornada" aria-labelledby="estudo-jornada-titulo">
+  <p class="eyebrow">Estudo de caso · Comunicação Aumentativa e Alternativa</p>
+  <h2 id="estudo-jornada-titulo">Da escolha dos cartões à frase falada</h2>
+  <p class="intro">Na Jornada de Bia, a pessoa escolhe o que quer dizer com cartões visuais. A síntese de voz reproduz a frase montada, e o vocabulário pode ser adaptado ao cotidiano de quem usa o aplicativo.</p>
+  <p>Exemplo fictício: <span class="case-example">Quero ouvir música</span></p>
+  <ol class="grid case-flow" role="list">
+    <li class="card"><h3>Escolher os cartões</h3><p>Na área Comunicação, selecione os cartões que expressam a mensagem e confira a frase montada.</p></li>
+    <li class="card"><h3>Ouvir a frase</h3><p>Acione a síntese de voz para reproduzir a mensagem escolhida.</p></li>
+    <li class="card"><h3>Personalizar o vocabulário</h3><p>Adicione ou edite cartões para incluir expressões e atividades usadas no cotidiano.</p></li>
+  </ol>
+  <div class="actions">
+    <a class="button" href="https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/">Experimentar a Jornada de Bia</a>
+    <a class="button secondary" href="https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1">Ver código da Jornada de Bia</a>
+  </div>
+</section>
 <section id="mapa-projetos" aria-labelledby="mapa-title">
 <p class="eyebrow">Um propósito comum</p><h2 id="mapa-title">Projetos que se conectam pelas pessoas.</h2>
 <p class="intro">Comunicação, aprendizagem, acessibilidade e acesso à informação orientam estas iniciativas independentes. Cada projeto tem seu próprio estágio de desenvolvimento.</p>
