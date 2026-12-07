@@ -1,0 +1,66 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f8f4;
+  --panel: #fff;
+  --line: #d4dfd7;
+  --txt: #14273a;
+  --muted: #44566a;
+  --accent: #176047;
+  --accent2: #176047;
+}
+
+body { background: var(--bg); }
+header, main, footer { max-width: 1200px; }
+header { border-bottom: 1px solid var(--line); }
+.brand { letter-spacing: -.02em; }
+.language-nav { background: #e9f0eb; padding: 5px 10px; border-radius: 7px; }
+.language-nav a { padding: 2px 0; }
+.hero { padding: clamp(48px, 8vw, 112px) 0 clamp(42px, 6vw, 76px); }
+.hero-copy { max-width: 880px; }
+.hero h1 { font-size: clamp(2.45rem, 7vw, 5.4rem); margin: 12px 0 8px; }
+.hero .role { margin: 0 0 18px; color: var(--accent); font-weight: 720; font-size: clamp(1.12rem, 2.5vw, 1.65rem); }
+.hero .lead { max-width: 65ch; }
+.hero .eyebrow { letter-spacing: .11em; }
+
+section { border-top: 1px solid var(--line); }
+.featured-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 26px; }
+.card, .card.featured { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.card.featured { border-top: 3px solid var(--accent); }
+.card.featured .tag { letter-spacing: .04em; }
+.card.featured .project-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin: 4px 0 6px;
+}
+.card p { flex: initial; }
+.card > .button, .card p + .link { margin-top: auto; }
+.button { border-radius: 7px; color: #fff; }
+.button:hover { background: #104d38; color: #fff; }
+.button.secondary:hover { background: #e9f0eb; color: var(--txt); }
+.skip-link { color: #fff; }
+
+.demo-shell { background: var(--panel); }
+.demo-top { background: #e9f0eb; }
+.demo-card-list button { background: #f4f7f4; border-color: var(--line); }
+.demo-card-list button:hover { background: #e9f0eb; }
+.demo-context select { border-color: #82948d; }
+.demo-fixed button { border-color: #82948d; }
+
+@media (max-width: 900px) {
+  .featured-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px) {
+  .featured-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 420px) {
+  header, main, footer { padding-inline: 16px; }
+  .card { padding: 18px; }
+}
