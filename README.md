@@ -4,7 +4,7 @@
 
 **Tecnologia com propósito humano.**
 
-[🌐 Visitar portfólio](https://rafaelrmayer.github.io/) · [💻 GitHub](https://github.com/rafaelrmayer) · [🔗 LinkedIn](https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/)
+[🌐 Visitar portfólio](https://rafaelrmayer.github.io/) · [💻 GitHub](https://github.com/rafaelrmayer) · [🔗 LinkedIn](https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/) · [Artigos no DEV.to](https://dev.to/rafael_rmayer)
 
 ---
 
