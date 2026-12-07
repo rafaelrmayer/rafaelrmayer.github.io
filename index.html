@@ -29,12 +29,35 @@
 <link rel="alternate" hreflang="x-default" href="https://rafaelrmayer.github.io/">
 <meta property="og:locale" content="pt_BR">
 <style>.language-nav{gap:.65rem;flex-shrink:0;font-size:.875rem}.language-nav a[aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:.25em}@media(max-width:900px){header{flex-wrap:wrap}}</style>
+<link rel="stylesheet" href="/css/editorial.css">
 </head>
 <body>
 <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
-<header><a class="brand" href="#inicio">Rafael Ricardo Mayer <span aria-hidden="true">♾️</span></a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#estudo-jornada">Jornada de Bia</a><a href="#projetos">Projetos</a><a href="#neural-api">Neural API</a><a href="#publicacoes">Publicações</a><a href="#contato">Contato</a></nav><nav class="language-nav" aria-label="Idioma do portfólio"><a href="/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a><a href="/en/" lang="en-CA" hreflang="en-CA">English</a><a href="/fr/" lang="fr-CA" hreflang="fr-CA">Français</a></nav></header>
+<header><a class="brand" href="#inicio">Rafael Ricardo Mayer <span aria-hidden="true">♾️</span></a><nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#estudo-jornada">Jornada de Bia</a><a href="#destaques">Projetos</a><a href="#neural-api">Neural API</a><a href="#publicacoes">Publicações</a><a href="#contato">Contato</a></nav><nav class="language-nav" aria-label="Idioma do portfólio"><a href="/" lang="pt-BR" hreflang="pt-BR" aria-current="page">Português</a><a href="/en/" lang="en-CA" hreflang="en-CA">English</a><a href="/fr/" lang="fr-CA" hreflang="fr-CA">Français</a></nav></header>
 <main id="inicio" tabindex="-1">
-<div class="hero"><div class="hero-copy"><p class="eyebrow">Desenvolvimento · Pesquisa · Acessibilidade</p><h1>Tecnologia com <span>propósito humano.</span></h1><p class="lead">Sou Rafael Ricardo Mayer, desenvolvedor de software, pesquisador independente e autor. Exploro como a inteligência artificial e a tecnologia assistiva podem ampliar possibilidades de comunicação, autonomia e inclusão.</p><div class="actions"><a class="button" href="#projetos">Conhecer projetos</a><a class="button secondary" href="#neural-api">Testar a Neural API</a><a class="button secondary" href="https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/" target="_blank" rel="noopener noreferrer">Meu LinkedIn ↗</a></div></div></div>
+<div class="hero"><div class="hero-copy"><p class="eyebrow">Desenvolvimento · Pesquisa · Acessibilidade</p><h1>Rafael Ricardo Mayer</h1><p class="role">Desenvolvedor de software e pesquisador independente</p><p class="lead">Desenvolvo software e pesquiso como a IA aplicada e a tecnologia assistiva podem ampliar a comunicação, a autonomia e a inclusão.</p><div class="actions"><a class="button" href="#destaques">Conhecer projetos</a><a class="button secondary" href="#neural-api">Testar a Neural API</a><a class="button secondary" href="https://www.linkedin.com/in/rafael-ricardo-mayer-478647a4/" target="_blank" rel="noopener noreferrer">Meu LinkedIn ↗</a></div></div></div>
+<section id="destaques" aria-labelledby="featured-title"><h2 id="featured-title">Projetos em destaque</h2><div class="grid featured-grid">
+<article class="card featured" id="jornada-de-bia">
+  <span class="tag">Em destaque · CAA · Acessibilidade · IA</span>
+  <h3>🌸 A Jornada de Bia</h3>
+  <img class="project-preview" src="/assets/jornada-preview.jpg" width="760" height="475" alt="Tela da Jornada de Bia com navegação para comunicação, rotina e atividades" decoding="async">
+<p>Aplicativo de comunicação assistiva para montar frases com cartões visuais, ouvir as frases com síntese de voz, personalizar cartões e organizar rotinas e atividades.</p>
+  <a class="button" href="https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/">Experimentar o aplicativo ↗</a>
+  <a class="link" href="https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1">Ver repositório ↗</a>
+</article>
+<article class="card featured" id="pequenas-girafas">
+  <span class="tag">Em destaque · Alfabetização inclusiva</span>
+  <h3>🦒 Pequenas Girafas</h3>
+  <img class="project-preview" src="/assets/girafas-preview.jpg" width="760" height="475" alt="Atividade do tema Fundo do mar no Pequenas Girafas" decoding="async">
+<p>Exploração de letras e palavras com imagens e áudio em português brasileiro. É possível associar imagem e palavra, completar uma letra e construir palavras clicando ou arrastando letras.</p>
+  <p>As sugestões usam regras e um grafo semântico local. O progresso fica no dispositivo, sem envio do histórico de aprendizagem ao servidor. A pessoa pode escolher livremente as atividades.</p>
+  <p>Demonstração experimental, sem validação pedagógica. Código disponível para reutilização não comercial sob PolyForm Noncommercial 1.0.0.</p>
+  <a class="button" href="https://pequenas-girafas.onrender.com/">Experimentar Pequenas Girafas</a>
+  <a class="link" href="https://github.com/rafaelrmayer/pequenas-girafas">Ver código e licença</a>
+</article>
+<article class="card featured"><span class="tag">PyTorch · FastAPI · Inferência</span><h3>🧠 Neural API</h3><img class="project-preview" src="/assets/neural-preview.jpg" width="760" height="475" alt="Demonstração Neural API com seleção de contexto e cartões ordenados" decoding="async">
+<p>API experimental publicada no RapidAPI, com redes neurais e Random Forest para demonstrações de inferência e ordenação de cartões. Os exemplos de cartões usam dados sintéticos e não possuem validação clínica.</p><a class="button" href="#neural-api">Experimentar a demonstração ↓</a><a class="link" href="https://rapidapi.com/RafaelMayer/api/neural-api">Acessar no RapidAPI ↗</a><a class="link" href="https://github.com/rafaelrmayer/neural-api">Ver repositório ↗</a></article>
+</div></section>
 <section id="sobre"><p class="eyebrow">Sobre mim</p><h2>Pesquisa aplicada, código e pessoas.</h2><p class="intro">Meu trabalho conecta desenvolvimento de software, inteligência artificial, acessibilidade e tecnologias para pessoas neurodivergentes, especialmente pessoas autistas. Desenvolvo projetos independentes e experimentais, com atenção à privacidade, ao aprendizado contínuo e às necessidades reais das pessoas.</p></section>
 <section id="estudo-jornada" aria-labelledby="estudo-jornada-titulo">
   <p class="eyebrow">Estudo de caso · Comunicação Aumentativa e Alternativa</p>
@@ -56,24 +79,8 @@
 <p class="intro">Comunicação, aprendizagem, acessibilidade e acesso à informação orientam estas iniciativas independentes. Cada projeto tem seu próprio estágio de desenvolvimento.</p>
 <figure class="project-map"><a href="mapa-projetos.png" aria-label="Abrir o mapa dos projetos em tamanho original"><img src="mapa-projetos.png" width="578" height="571" loading="lazy" decoding="async" alt="Mapa dos projetos em torno da neurodiversidade: Jornada de Bia — comunicar; Pequenas Girafas — aprender; Sensory Load — acessibilidade; Rede Girassol — cuidar; Non Verbal — compreender."></a><figcaption>Projetos independentes. Um propósito em comum. Ilustração criada com auxílio de IA.</figcaption></figure>
 </section>
-<section id="projetos"><p class="eyebrow">Portfólio</p><h2>Projetos de acessibilidade, educação e software</h2><p class="intro">Iniciativas independentes em diferentes estágios de desenvolvimento. Recursos experimentais não representam validação clínica ou científica.</p><div class="grid">
-<article class="card featured" id="jornada-de-bia">
-  <span class="tag">Em destaque · CAA · Acessibilidade · IA</span>
-  <h3>🌸 A Jornada de Bia</h3>
-  <p>Aplicativo de comunicação assistiva para montar frases com cartões visuais, ouvir as frases com síntese de voz, personalizar cartões e organizar rotinas e atividades.</p>
-  <a class="button" href="https://rafaelrmayer.github.io/jornada-de-Bia_Sakura_V_9.1/">Experimentar o aplicativo ↗</a>
-  <a class="link" href="https://github.com/rafaelrmayer/jornada-de-Bia_Sakura_V_9.1">Ver repositório ↗</a>
-</article>
-<article class="card featured" id="pequenas-girafas">
-  <span class="tag">Em destaque · Alfabetização inclusiva</span>
-  <h3>🦒 Pequenas Girafas</h3>
-  <p>Exploração de letras e palavras com imagens e áudio em português brasileiro. É possível associar imagem e palavra, completar uma letra e construir palavras clicando ou arrastando letras.</p>
-  <p>As sugestões usam regras e um grafo semântico local. O progresso fica no dispositivo, sem envio do histórico de aprendizagem ao servidor. A pessoa pode escolher livremente as atividades.</p>
-  <p>Demonstração experimental, sem validação pedagógica. Código disponível para reutilização não comercial sob PolyForm Noncommercial 1.0.0.</p>
-  <a class="button" href="https://pequenas-girafas.onrender.com/">Experimentar Pequenas Girafas</a>
-  <a class="link" href="https://github.com/rafaelrmayer/pequenas-girafas">Ver código e licença</a>
-</article>
-<article class="card"><span class="tag">PyTorch · FastAPI · Inferência</span><h3>🧠 Neural API</h3><p>API experimental publicada no RapidAPI, com redes neurais e Random Forest para demonstrações de inferência e ordenação de cartões. Os exemplos de cartões usam dados sintéticos e não possuem validação clínica.</p><a class="link" href="#neural-api">Experimentar a demonstração ↓</a><a class="link" href="https://rapidapi.com/RafaelMayer/api/neural-api">Acessar no RapidAPI ↗</a><a class="link" href="https://github.com/rafaelrmayer/neural-api">Ver repositório ↗</a></article>
+<section id="projetos"><p class="eyebrow">Portfólio</p><h2>Outros projetos de acessibilidade, educação e software</h2><p class="intro">Iniciativas independentes em diferentes estágios de desenvolvimento. Recursos experimentais não representam validação clínica ou científica.</p><div class="grid">
+
 <article class="card" id="nonverbal-api">
   <span class="tag">Python · FastAPI · MediaPipe · WebAssembly</span>
   <h3>Nonverbal API</h3>
