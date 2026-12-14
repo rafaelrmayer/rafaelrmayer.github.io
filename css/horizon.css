@@ -1,0 +1,17 @@
+:root{--bg:#f7f5ee;--panel:#fffdf8;--line:#d4dfd7;--txt:#14273a;--muted:#44566a;--accent:#176047;--accent2:#176047;--soft:#e9f0eb;--button-text:#fff}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101923;--panel:#182532;--line:#42566a;--txt:#f0eee6;--muted:#c0cedb;--accent:#a8dcb5;--accent2:#a8dcb5;--soft:#243644;--button-text:#101923}
+body{background:var(--bg);color:var(--txt)}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero:after{content:"";position:absolute;z-index:-1;right:-100px;top:0;width:420px;height:420px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 39px,var(--line) 40px 41px,transparent 42px 59px);opacity:.42;pointer-events:none}
+.horizon-slogan{font-family:Georgia,serif;font-size:clamp(1.45rem,3vw,2.5rem);line-height:1.3;color:var(--accent);max-width:27ch;margin:20px 0}
+.card,.card.featured{border-radius:16px;background:var(--panel)}
+.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.horizon-group{margin-top:36px}
+.language-nav,.demo-top,.demo-card-list button,.demo-card-list button:hover,.button.secondary:hover{background:var(--soft);color:var(--txt)}
+.button,.skip-link{color:var(--button-text)}
+.button:hover{background:var(--accent);color:var(--button-text);text-decoration:underline}
+.button.secondary,.button.secondary:hover{color:var(--txt)}
+.theme-toggle{font:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.demo-shell,.demo-context select,.demo-fixed button{background:var(--panel);color:var(--txt)}
+@media(max-width:700px){.featured-grid{grid-template-columns:1fr}.hero:after{opacity:.18;right:-230px}}
