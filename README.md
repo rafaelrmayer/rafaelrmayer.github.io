@@ -38,6 +38,18 @@ Os projetos encontram-se em diferentes estágios de desenvolvimento. Componentes
 
 [Sinal de Apoio](https://github.com/rafaelrmayer/sinal-de-apoio) é um protótipo Android para solicitar ajuda. O acesso pela tela bloqueada segue em teste.
 
+## 🎮 Jogos e experiências interativas
+
+### Bia e Lume — O Caminho das Tintas
+
+**Homebrew SNES · 65C816 · Python · Pixel art · Acessibilidade sensorial**
+
+Uma aventura original de exploração livre, criada para Bia e outras crianças, sem cronômetro, pontuação, mortes ou tarefas obrigatórias. Lume acompanha a exploração de um bosque de seis telas, com pequenas descobertas, frutas, pelúcias e pausas opcionais. O modo calmo suaviza as cores e mantém os animais estáticos; o modo aventura acrescenta movimentos ambientais suaves.
+
+**Protótipo v0.15 em desenvolvimento.** ROM LoROM de 1 MiB, geração em Python e código 65C816, com compilação e testes automatizados. A validação desta versão em emulador completo e console físico permanece pendente. A licença de reutilização ainda será definida.
+
+[Repositório e instruções de teste](https://github.com/rafaelrmayer/bia-e-lume-snes) · [Compilações no GitHub Actions](https://github.com/rafaelrmayer/bia-e-lume-snes/actions) · [Seção de jogos do portfólio](https://rafaelrmayer.github.io/#jogos)
+
 ## Rede Girassol: informação organizada para ajudar
 
 A [seção do portfólio](https://rafaelrmayer.github.io/#rede-girassol) apresenta o painel para pessoas que procuram serviços e a API JSON documentada para desenvolvedores. A cobertura inicial é parcial, em Curitiba/PR; os registros não confirmam vagas, linha telefônica ativa ou vínculo com planos. O módulo Encontre apoio usa resumos revisados, sem geração por IA.
